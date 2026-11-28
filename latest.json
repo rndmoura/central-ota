@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "5.17",
+  "versionCode": 60,
+  "versionName": "5.19",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "a042b27e153728067ce6b20e31b715523c553df7478b4b592954426073255846",
-  "notes": "Atualizacao automatica da Central v5.17"
+  "sha256": "6dcd5218cf064f634bcf322d860fdaf36b9f0548f4ddea9a11d51b6fc61509ae",
+  "notes": "Atualizacao automatica da Central v5.19"
 }
