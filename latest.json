@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "7.3",
+  "versionCode": 150,
+  "versionName": "7.4",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "96073ce2ac99f674a68307fb4d6bf981c2560bb58d4376b24cef3c836726230f",
-  "notes": "v7.3 - camera so conecta no Wi-Fi com a tela aberta (4G livre), vigia do 4G com root, gravacao continua do OBD com teto e backup no GitHub"
+  "sha256": "e2fb0152f699294f1de10a033a0e300a111c1c943bf7a06c744479d730f6ea61",
+  "notes": "v7.4 - Jarvis: IA com modelo atual e erro explicado, status e atalho da voz neural (HayaiTTS)"
 }
