@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "7.1",
+  "versionCode": 148,
+  "versionName": "7.2",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "d43489934fe4b032c7587dafa0ab7152a967a293b205a04fe60f0d4b5342876e",
-  "notes": "v7.1 - Central sem o apagao de 90 s na partida (camera), instalacao de modulos com plano B, codigo reorganizado e testado"
+  "sha256": "06cc3936cb9d1e492a3d17b68c1d5ff2ff30d3659945bcec7c1e6f576cde2637",
+  "notes": "v7.2 - abas Combustivel e Eletrica separadas, sensores novos do motor e do ar (oleo, catalisadores, falhas por cilindro, alternador, nivel do painel), varredura do ABS no modo 22 e CarScanner sem travar"
 }
