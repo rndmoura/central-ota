@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "7.0",
+  "versionCode": 147,
+  "versionName": "7.1",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "b755d42a2c182b374ef704f86271112247c4cf6af815e249a0accf7cc750bb10",
-  "notes": "Atualizacao automatica da Central v7.0"
+  "sha256": "d43489934fe4b032c7587dafa0ab7152a967a293b205a04fe60f0d4b5342876e",
+  "notes": "v7.1 - Central sem o apagao de 90 s na partida (camera), instalacao de modulos com plano B, codigo reorganizado e testado"
 }
