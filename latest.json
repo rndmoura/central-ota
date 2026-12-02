@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "7.5",
+  "versionCode": 152,
+  "versionName": "7.6",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "ac44ad0d0e6983f421d8b8acb519326cc7bab01bb65fdb9ec10a23a99c094eba",
-  "notes": "v7.5 - voz neural: escolhe a voz em portugues do HayaiTTS direto (sem depender do idioma padrao)"
+  "sha256": "06115b5be50cdaee5feb757a5da058507a00ba69d3b403825a4300c804bba1b8",
+  "notes": "v7.6 - mapa so Google com cockpit, zoom + e -, ampliar mapa, botao do Waze, sem banners vazios; Wi-Fi salva a rede e mostra o nome; root tenta de novo; Jarvis atualiza a tabela; sem CarLink"
 }
