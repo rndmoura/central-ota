@@ -1,7 +1,7 @@
 {
-  "versionCode": 150,
-  "versionName": "7.4",
+  "versionCode": 151,
+  "versionName": "7.5",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "e2fb0152f699294f1de10a033a0e300a111c1c943bf7a06c744479d730f6ea61",
-  "notes": "v7.4 - Jarvis: IA com modelo atual e erro explicado, status e atalho da voz neural (HayaiTTS)"
+  "sha256": "ac44ad0d0e6983f421d8b8acb519326cc7bab01bb65fdb9ec10a23a99c094eba",
+  "notes": "v7.5 - voz neural: escolhe a voz em portugues do HayaiTTS direto (sem depender do idioma padrao)"
 }
