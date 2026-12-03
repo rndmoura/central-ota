@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "7.8",
+  "versionCode": 155,
+  "versionName": "7.9",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "9f523a7fad6ac5de84f2071da69d9f6c585487e74dec09934dabc6cdad71e0b5",
-  "notes": "v7.8 - corrige download da atualizacao com VPN ligada; - garagem nova: oficina 3D com 12 carros que chegam freando, ficha tecnica completa; carro escolhido muda icone do mapa, cores e fundo do painel; aba Combustivel com proveta da mistura e tanque"
+  "sha256": "c0204700440c5218b4a60bb84927e4bf558d59d529f12cf169b70c23c409feac",
+  "notes": "v7.9 - velocidade x limite da via no mapa (pisca acima); temperatura, ar e marcha no bloqueio e no topo; mapa Google 3D estilo jogo; garagem com 14 carros (Opala e carrinho de golfe), nomes novos e icones revisados; proveta com alcool em cima; voz do Jarvis ja mostra o motor; A/C pelo evaporador"
 }
