@@ -1,7 +1,7 @@
 {
-  "versionCode": 152,
-  "versionName": "7.6",
+  "versionCode": 153,
+  "versionName": "7.7",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "06115b5be50cdaee5feb757a5da058507a00ba69d3b403825a4300c804bba1b8",
-  "notes": "v7.6 - mapa so Google com cockpit, zoom + e -, ampliar mapa, botao do Waze, sem banners vazios; Wi-Fi salva a rede e mostra o nome; root tenta de novo; Jarvis atualiza a tabela; sem CarLink"
+  "sha256": "b9285026c8495be8627138112269d9ebd8a90926303cc971654a319610d81b75",
+  "notes": "v7.7 - garagem nova: oficina 3D com 12 carros que chegam freando, ficha tecnica completa; carro escolhido muda icone do mapa, cores e fundo do painel; aba Combustivel com proveta da mistura e tanque"
 }
