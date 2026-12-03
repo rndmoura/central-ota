@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "7.7",
+  "versionCode": 154,
+  "versionName": "7.8",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "b9285026c8495be8627138112269d9ebd8a90926303cc971654a319610d81b75",
-  "notes": "v7.7 - garagem nova: oficina 3D com 12 carros que chegam freando, ficha tecnica completa; carro escolhido muda icone do mapa, cores e fundo do painel; aba Combustivel com proveta da mistura e tanque"
+  "sha256": "9f523a7fad6ac5de84f2071da69d9f6c585487e74dec09934dabc6cdad71e0b5",
+  "notes": "v7.8 - corrige download da atualizacao com VPN ligada; - garagem nova: oficina 3D com 12 carros que chegam freando, ficha tecnica completa; carro escolhido muda icone do mapa, cores e fundo do painel; aba Combustivel com proveta da mistura e tanque"
 }
