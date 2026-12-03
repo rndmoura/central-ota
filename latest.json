@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "7.9",
+  "versionCode": 156,
+  "versionName": "7.9.1",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "c0204700440c5218b4a60bb84927e4bf558d59d529f12cf169b70c23c409feac",
-  "notes": "v7.9 - velocidade x limite da via no mapa (pisca acima); temperatura, ar e marcha no bloqueio e no topo; mapa Google 3D estilo jogo; garagem com 14 carros (Opala e carrinho de golfe), nomes novos e icones revisados; proveta com alcool em cima; voz do Jarvis ja mostra o motor; A/C pelo evaporador"
+  "sha256": "76136a2d5b6eba153e782f38d37d52c571c91dedbd68ebb590f6c35e7ad852be",
+  "notes": "v7.9.1 - correcoes do teste na rua: placa estimada vira "30 aprox.", placa ignora rua atravessada e via paralela (confirma 2 leituras), marcha nao fica presa em P, voz do Jarvis no canal da musica"
 }
