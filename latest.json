@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "7.9.1",
+  "versionCode": 157,
+  "versionName": "7.9.2",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "76136a2d5b6eba153e782f38d37d52c571c91dedbd68ebb590f6c35e7ad852be",
-  "notes": "v7.9.1 - correcoes do teste na rua: placa estimada vira "30 aprox.", placa ignora rua atravessada e via paralela (confirma 2 leituras), marcha nao fica presa em P, voz do Jarvis no canal da musica"
+  "sha256": "ca0659c16bf56bf38383c135e15051ed1aba13e46ee5a09e2ddba088486e0e67",
+  "notes": "v7.9.2 - distancia da viagem completa com GPS quando o OBD nao le (inicio e sonda); coleta ANDANDO do ABS (rodas, volante, G) na Sonda; resultados das sondas acumulam e sobem pro log na hora; + correcoes da 7.9.1"
 }
