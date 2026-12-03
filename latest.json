@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "7.9.4",
+  "versionCode": 160,
+  "versionName": "7.9.5",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "c48ea531c45d2fb4aba498648940b791688c82dc558d4186c7826b656b024f8e",
-  "notes": "v7.9.4 - Sonda: "Validar o que ja foi identificado" mostra ao vivo rodas, volante, acelerador, G e giro traduzidos (1 min) + tudo da 7.9.3"
+  "sha256": "a4bbf5a8be33d20e053e32f37d93e12f3d943af029b552d8a44d95afa00fd2e4",
+  "notes": "v7.9.5 - efeito robo na voz do Jarvis; microfone nao trava (cod 8); volante e rodas sempre no painel; tempo da viagem igual ao painel do carro; OTA volta a verificar; validacao espera o OBD; log da camera"
 }
