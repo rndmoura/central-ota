@@ -1,7 +1,7 @@
 {
-  "versionCode": 157,
-  "versionName": "7.9.2",
+  "versionCode": 158,
+  "versionName": "7.9.3",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "ca0659c16bf56bf38383c135e15051ed1aba13e46ee5a09e2ddba088486e0e67",
-  "notes": "v7.9.2 - distancia da viagem completa com GPS quando o OBD nao le (inicio e sonda); coleta ANDANDO do ABS (rodas, volante, G) na Sonda; resultados das sondas acumulam e sobem pro log na hora; + correcoes da 7.9.1"
+  "sha256": "ab93b47c9ddf4de798e680ec270782cbc5d48c8a645a4f8e109039d50436f083",
+  "notes": "v7.9.3 - volante e 4 rodas no painel; escolher voz do Jarvis + Testar som (mostra volume e saida); pesquisa por "Vovorola"; camera avisa quando nao tem imagem; sonda nova (outros modulos modo 22); tempo da viagem desde a partida"
 }
