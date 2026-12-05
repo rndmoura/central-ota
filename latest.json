@@ -1,7 +1,7 @@
 {
-  "versionCode": 164,
-  "versionName": "7.10.3",
+  "versionCode": 165,
+  "versionName": "7.10.4",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "2a58b3c74a9b4b54c48c42e4f8a95f2090cafc6fe3803d103cd59b2dd8898180",
-  "notes": "v7.10.3 - Forca G real pelo sensor do ABS (medidor e picos da viagem); atualizacao confere a versao na hora e tenta de novo sozinha; Sonda mais limpa"
+  "sha256": "d4c6223c753f36a51663877368cb198d1e04c45040ad8b8bfc10369ee2c0280c",
+  "notes": "v7.10.4 - mapa offline da regiao metropolitana de Porto Alegre (reserva do Google: sem internet o mapa continua aparecendo)"
 }
