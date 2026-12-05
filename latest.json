@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "7.10.0",
+  "versionCode": 162,
+  "versionName": "7.10.1",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "0a2e250254020197c66e8a599b73fe302721410432ba94be689a3d2a6c2947cc",
-  "notes": "v7.10.0 - desbloqueio pelo iPhone e por frase falada; menu Seguranca (troca de PIN/frase pede o PIN atual); botoes maiores (musica 72px, mapa e voltar 56px); modo em movimento; tela inicial com velocidade, marcha, autonomia e motor; Config simplificado + Avancado; Viagem com 4 numeros andando; fonte embutida; tela mais segura; OBD sem sondas embaralhadas; varreduras paradas nao rodam andando"
+  "sha256": "c8b8d40a093e41b0ab376fc01795ec09ef6ad1c0c15c22c54108338285f60384",
+  "notes": "v7.10.1 - erro visivel quando um app ou link nao abre (gaveta, CarScanner, Waze, Spotify pelo Jarvis); garagem para de atualizar escondida; paleta de cores organizada (sem mudanca visual)"
 }
