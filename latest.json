@@ -1,7 +1,7 @@
 {
-  "versionCode": 163,
-  "versionName": "7.10.2",
+  "versionCode": 164,
+  "versionName": "7.10.3",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "e1fbc5b081406f47556593a24c599d43280ed69e8e9fe4dabbe1abca6d19f06d",
-  "notes": "v7.10.2 - CarPlay com painel proprio (padrao: so musica, sem tela espelhada); Viagem abre no resumo; Config com Sensores; Sonda OBD enxugada; faixa maior no bloqueio; nome amigavel das vozes"
+  "sha256": "2a58b3c74a9b4b54c48c42e4f8a95f2090cafc6fe3803d103cd59b2dd8898180",
+  "notes": "v7.10.3 - Forca G real pelo sensor do ABS (medidor e picos da viagem); atualizacao confere a versao na hora e tenta de novo sozinha; Sonda mais limpa"
 }
