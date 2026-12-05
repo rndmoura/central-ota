@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "7.10.5",
+  "versionCode": 167,
+  "versionName": "7.10.6",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "a55c51227bfcdc1b5d19412a6a15c2de3167d2752bd4292077a35a124d81ab9c",
-  "notes": "v7.10.5 - Para onde: botoes grandes Falar (ja escutando) e Digitar; Sonda: teste do botao de voz do volante e coleta da freada (Forca G do ABS)"
+  "sha256": "3e7d280497931fbbb867f189199c79671052532ab33d8ae90e7ac2080514929d",
+  "notes": "v7.10.6 - Jarvis ouve sem internet: escuta offline (instale em Firmware e apps). Jarvis > Escuta: Automatico, Sempre offline ou So Google"
 }
