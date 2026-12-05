@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "7.10.4",
+  "versionCode": 166,
+  "versionName": "7.10.5",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "d4c6223c753f36a51663877368cb198d1e04c45040ad8b8bfc10369ee2c0280c",
-  "notes": "v7.10.4 - mapa offline da regiao metropolitana de Porto Alegre (reserva do Google: sem internet o mapa continua aparecendo)"
+  "sha256": "a55c51227bfcdc1b5d19412a6a15c2de3167d2752bd4292077a35a124d81ab9c",
+  "notes": "v7.10.5 - Para onde: botoes grandes Falar (ja escutando) e Digitar; Sonda: teste do botao de voz do volante e coleta da freada (Forca G do ABS)"
 }
