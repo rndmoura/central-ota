@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "7.10.1",
+  "versionCode": 163,
+  "versionName": "7.10.2",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "c8b8d40a093e41b0ab376fc01795ec09ef6ad1c0c15c22c54108338285f60384",
-  "notes": "v7.10.1 - erro visivel quando um app ou link nao abre (gaveta, CarScanner, Waze, Spotify pelo Jarvis); garagem para de atualizar escondida; paleta de cores organizada (sem mudanca visual)"
+  "sha256": "e1fbc5b081406f47556593a24c599d43280ed69e8e9fe4dabbe1abca6d19f06d",
+  "notes": "v7.10.2 - CarPlay com painel proprio (padrao: so musica, sem tela espelhada); Viagem abre no resumo; Config com Sensores; Sonda OBD enxugada; faixa maior no bloqueio; nome amigavel das vozes"
 }
