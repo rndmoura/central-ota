@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "7.10.6",
+  "versionCode": 168,
+  "versionName": "7.10.7",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "3e7d280497931fbbb867f189199c79671052532ab33d8ae90e7ac2080514929d",
-  "notes": "v7.10.6 - Jarvis ouve sem internet: escuta offline (instale em Firmware e apps). Jarvis > Escuta: Automatico, Sempre offline ou So Google"
+  "sha256": "a8bea218be85a5d03dade89e96c3e4c31c5c3b036966b45d5b0b5c5d418dd89b",
+  "notes": "v7.10.7 - Jarvis ouve um comando depois do bom dia e nao trava mais calado; Sonda: teste novo dos botoes do volante; Forca G, velocidade maxima e km corrigidos"
 }
