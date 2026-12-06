@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "7.10.7",
+  "versionCode": 169,
+  "versionName": "7.10.8",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "a8bea218be85a5d03dade89e96c3e4c31c5c3b036966b45d5b0b5c5d418dd89b",
-  "notes": "v7.10.7 - Jarvis ouve um comando depois do bom dia e nao trava mais calado; Sonda: teste novo dos botoes do volante; Forca G, velocidade maxima e km corrigidos"
+  "sha256": "0c1c09d554344f67862d060ea5aeb67614b45934b548d30fc58f3dc1f8abeb6d",
+  "notes": "v7.10.8 - Camera: troca frente e tras, abre mais rapido e video ajustado; PIN funciona com o carro andando; botao Bloquear andando (desligado) em Avancado; Sonda mais limpa"
 }
