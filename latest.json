@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "7.10.9",
+  "versionCode": 171,
+  "versionName": "7.10.10",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "970f1cf32bb7aacb10ccd8bb072ccb7529eb86d09754316da9040ef6f6c32b8e",
-  "notes": "v7.10.9 - Voz 5 propria do Jarvis (instalar na tela do Jarvis); camera em tela cheia e pareamento para ver a traseira; alerta de pneu; corrigir limite tocando na placa; app Nucleo atualiza pela versao; sonda do Bluetooth do carro"
+  "sha256": "3af85d4be22d7e34c9f42c180ff0b73a87c1f7f6beb52c347b0ce4764dd4f1bb",
+  "notes": "v7.10.10 - Voz do Jarvis sem chiado e falas comuns mais rapidas; camera abre em tela cheia; nova tentativa de liberar a traseira; parear a caixa com o Bluetooth do carro; sonda da camera na mesma tela"
 }
