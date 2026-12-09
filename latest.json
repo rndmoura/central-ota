@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "7.10.10",
+  "versionCode": 172,
+  "versionName": "7.10.11",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "3af85d4be22d7e34c9f42c180ff0b73a87c1f7f6beb52c347b0ce4764dd4f1bb",
-  "notes": "v7.10.10 - Voz do Jarvis sem chiado e falas comuns mais rapidas; camera abre em tela cheia; nova tentativa de liberar a traseira; parear a caixa com o Bluetooth do carro; sonda da camera na mesma tela"
+  "sha256": "e26107888b820d3ccd5d111da9735ed1e0064c35e8e6d6c1aed9c3a768d05332",
+  "notes": "v7.10.11 - Mapa gira junto com o carro nas duas visoes (de cima e de frente); camera com menos atraso; botao pra copiar a autorizacao do app 70mai e liberar a camera traseira (precisa de root); a Central agora escuta o botao de voz do volante pelo canal do CarPlay"
 }
