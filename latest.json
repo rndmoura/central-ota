@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "7.10.11",
+  "versionCode": 173,
+  "versionName": "7.10.12",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "e26107888b820d3ccd5d111da9735ed1e0064c35e8e6d6c1aed9c3a768d05332",
-  "notes": "v7.10.11 - Mapa gira junto com o carro nas duas visoes (de cima e de frente); camera com menos atraso; botao pra copiar a autorizacao do app 70mai e liberar a camera traseira (precisa de root); a Central agora escuta o botao de voz do volante pelo canal do CarPlay"
+  "sha256": "73526702b502c846e9e60a4081aaf6c0d1579078ec7b473a9d34ee44d06058c2",
+  "notes": "v7.10.12 - Camera traseira: a Central agora pega a chave que o app 70mai esta usando (no registro dele, precisa de root) alem dos arquivos; leitura mais robusta. Captura ao vivo tambem usa essa chave. Rodar Sonda do carro > 4 com a camera ligada"
 }
