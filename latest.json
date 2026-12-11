@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "7.10.13",
+  "versionCode": 175,
+  "versionName": "7.10.14",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "bdcb0ab33c00ca000e4d2a1c12bfdfebeb373ae5e350b2e177e983275c5b9cdf",
-  "notes": "v7.10.13 - Botao de voz do volante: quando nao ha CarPlay, o aperto tenta abrir o assistente e falha; agora a Central escuta esse evento e abre o Jarvis sozinha. Precisa de root. Use com o CarPlay/telefone desconectado."
+  "sha256": "70a8fd400e893bdb9cf8fee1ea0d490fbd1edb33622545456fb0cd26ddbd17a1",
+  "notes": "v7.10.14 - Jarvis: (1) nao cumprimenta mais sozinho ao ligar o carro - so responde quando chamado (botao do volante, logo ou \"Vovorola\"); (2) mais estavel - nao abre o microfone duas vezes nem fala uma coisa por cima da outra; (3) pergunta aberta que nao e comando agora sobe pra IA sozinha (nao precisa dizer \"Vovorola\"). A IA pode ser desligada em Config > Jarvis."
 }
