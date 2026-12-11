@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "7.10.12",
+  "versionCode": 174,
+  "versionName": "7.10.13",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "73526702b502c846e9e60a4081aaf6c0d1579078ec7b473a9d34ee44d06058c2",
-  "notes": "v7.10.12 - Camera traseira: a Central agora pega a chave que o app 70mai esta usando (no registro dele, precisa de root) alem dos arquivos; leitura mais robusta. Captura ao vivo tambem usa essa chave. Rodar Sonda do carro > 4 com a camera ligada"
+  "sha256": "bdcb0ab33c00ca000e4d2a1c12bfdfebeb373ae5e350b2e177e983275c5b9cdf",
+  "notes": "v7.10.13 - Botao de voz do volante: quando nao ha CarPlay, o aperto tenta abrir o assistente e falha; agora a Central escuta esse evento e abre o Jarvis sozinha. Precisa de root. Use com o CarPlay/telefone desconectado."
 }
