@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "7.10.14",
+  "versionCode": 177,
+  "versionName": "7.10.16",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "70a8fd400e893bdb9cf8fee1ea0d490fbd1edb33622545456fb0cd26ddbd17a1",
-  "notes": "v7.10.14 - Jarvis: (1) nao cumprimenta mais sozinho ao ligar o carro - so responde quando chamado (botao do volante, logo ou \"Vovorola\"); (2) mais estavel - nao abre o microfone duas vezes nem fala uma coisa por cima da outra; (3) pergunta aberta que nao e comando agora sobe pra IA sozinha (nao precisa dizer \"Vovorola\"). A IA pode ser desligada em Config > Jarvis."
+  "sha256": "132711289388512f658a9fb791213e020a30e4b73cbc591c6245f24e2929e24b",
+  "notes": "v7.10.16 - Camera: tocar \"ver traseira\" nesta camera (que so troca de lente no app da 70mai) nao derruba mais o video da frente - a Central avisa e segue na frente. Bluetooth do carro: a sonda agora procura e pareia no proprio Toyota Corolla (pede pra deixar o multimidia na tela de adicionar aparelho) em vez de mandar escolher a caixa. Sondas afinadas: teste de voz marca se o viva-voz (HFP) estava ligado em cada aperto (pra ver se o botao do volante passa a vir pelo HFP depois de parear), \"copiar autorizacao\" avisa na hora se o app da 70mai nao esta na caixa, e a espera do Wi-Fi da camera virou um lugar so. Junto: Jarvis gere a Central por voz (abre/fecha apps como \"abre o Waze\"/\"fecha o Spotify\", \"volta pra central\", abre telas, \"aumenta o volume\"/\"muta\"), sem cumprimento automatico, mais estavel e pergunta aberta sobe pra IA."
 }
