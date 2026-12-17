@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "7.10.16",
+  "versionCode": 178,
+  "versionName": "7.10.17",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "132711289388512f658a9fb791213e020a30e4b73cbc591c6245f24e2929e24b",
-  "notes": "v7.10.16 - Camera: tocar \"ver traseira\" nesta camera (que so troca de lente no app da 70mai) nao derruba mais o video da frente - a Central avisa e segue na frente. Bluetooth do carro: a sonda agora procura e pareia no proprio Toyota Corolla (pede pra deixar o multimidia na tela de adicionar aparelho) em vez de mandar escolher a caixa. Sondas afinadas: teste de voz marca se o viva-voz (HFP) estava ligado em cada aperto (pra ver se o botao do volante passa a vir pelo HFP depois de parear), \"copiar autorizacao\" avisa na hora se o app da 70mai nao esta na caixa, e a espera do Wi-Fi da camera virou um lugar so. Junto: Jarvis gere a Central por voz (abre/fecha apps como \"abre o Waze\"/\"fecha o Spotify\", \"volta pra central\", abre telas, \"aumenta o volume\"/\"muta\"), sem cumprimento automatico, mais estavel e pergunta aberta sobe pra IA."
+  "sha256": "1ef4fa13a10a2204e28c083a9c2b238aa6e9107a4149c46d93fa888ed09650dd",
+  "notes": "v7.10.17 - Pneus (TPMS): agora cabe tudo numa tela so, sem rolagem - o carro aparece grande e, ao lado, um painel com pressao, temperatura e bateria de cada roda (com o numero do sensor, que bate com o gravado nele). O ajuste de qual sensor esta em cada roda saiu da tela principal e ficou atras de um cadeado \"Alterar posicoes dos sensores\": depois de configurado fica travado, e pra mudar pede confirmacao - assim ninguem troca a posicao sem querer. Novo botao \"Avisar abaixo de X psi\" pra escolher a partir de quanto a Central avisa pressao baixa. Leitura dos sensores (familia hrtpms/Bekubee) e os alertas de voz/tela seguem funcionando."
 }
