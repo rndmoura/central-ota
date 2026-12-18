@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "7.10.17",
+  "versionCode": 180,
+  "versionName": "7.10.19",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "1ef4fa13a10a2204e28c083a9c2b238aa6e9107a4149c46d93fa888ed09650dd",
-  "notes": "v7.10.17 - Pneus (TPMS): agora cabe tudo numa tela so, sem rolagem - o carro aparece grande e, ao lado, um painel com pressao, temperatura e bateria de cada roda (com o numero do sensor, que bate com o gravado nele). O ajuste de qual sensor esta em cada roda saiu da tela principal e ficou atras de um cadeado \"Alterar posicoes dos sensores\": depois de configurado fica travado, e pra mudar pede confirmacao - assim ninguem troca a posicao sem querer. Novo botao \"Avisar abaixo de X psi\" pra escolher a partir de quanto a Central avisa pressao baixa. Leitura dos sensores (familia hrtpms/Bekubee) e os alertas de voz/tela seguem funcionando."
+  "sha256": "03701bc34f7e8723736eb3efc202b98444385611f67f0779ce7c817fff91fce0",
+  "notes": "v7.10.19 - Pneus (TPMS) e OBD. Agora o TPMS escuta em RAJADAS: faz uma varredura ao ligar o carro e depois so a cada 30 minutos (antes ficava ouvindo o tempo todo e isso derrubava a conexao do OBD - visto no log). Com isso o OBD ganha prioridade no Bluetooth e fica mais estavel. Botao \"Atualizar\" na tela de Pneus pra uma varredura na hora quando quiser. Monitor de bateria dos sensores: avisa (na tela e por voz) quando a pilha de um sensor fica fraca, pra trocar. Protocolo travado no sensor instalado (mais leve, sem os codigos de outras marcas). A tela de Pneus continua guardando a ultima leitura de cada roda e nao zera mais."
 }
