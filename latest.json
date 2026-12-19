@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "7.10.21",
+  "versionCode": 183,
+  "versionName": "7.10.22",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "027077dfd28d50ad0838adefb795edff03c651c2773eb5f969bf15f67645f36b",
-  "notes": "v7.10.21 - Conserto do Jarvis travando/sobrepondo a voz. O microfone estava abrindo no meio da fala (o timer era curto demais pra voz propria, que leva ~2-4s pra comecar), entao o Jarvis se ouvia e entrava em loop (falava, se ouvia, falava de novo). Agora o mic so abre quando a fala termina de verdade. Resto igual a v7.10.20."
+  "sha256": "f6081e35e3d140893db5c5d039eb02e172cbe78815d62f06f6e00920ed7550ec",
+  "notes": "v7.10.22 - Temperatura \"la fora\" agora usa o ambiente AJUSTADO do carro (213D), o mesmo numero que o painel mostra, em vez da internet - assim a Central anda junto com o painel (a internet fica de reserva se o OBD cair). Microfone e volume do volante confirmados (botoes reconhecidos; so o audio do mic nao passa pelo CarPlay, limite do CarPlay) - tirei do \"Falta testar\". Distancia da viagem agora bate com o painel: o velocimetro le um pouco alto (por lei), entao a distancia integrada ficava ~3% maior que o hodometro - corrigi so a distancia (fator 0,971), a velocidade mostrada continua igual ao velocimetro, como o proprio carro faz. Resto igual a v7.10.21."
 }
