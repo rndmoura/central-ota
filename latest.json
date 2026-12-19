@@ -1,7 +1,7 @@
 {
-  "versionCode": 183,
-  "versionName": "7.10.22",
+  "versionCode": 184,
+  "versionName": "7.10.23",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "f6081e35e3d140893db5c5d039eb02e172cbe78815d62f06f6e00920ed7550ec",
-  "notes": "v7.10.22 - Temperatura \"la fora\" agora usa o ambiente AJUSTADO do carro (213D), o mesmo numero que o painel mostra, em vez da internet - assim a Central anda junto com o painel (a internet fica de reserva se o OBD cair). Microfone e volume do volante confirmados (botoes reconhecidos; so o audio do mic nao passa pelo CarPlay, limite do CarPlay) - tirei do \"Falta testar\". Distancia da viagem agora bate com o painel: o velocimetro le um pouco alto (por lei), entao a distancia integrada ficava ~3% maior que o hodometro - corrigi so a distancia (fator 0,971), a velocidade mostrada continua igual ao velocimetro, como o proprio carro faz. Resto igual a v7.10.21."
+  "sha256": "4c7be42c889ad51aa63c64ecef7fd349ea6ae53e0bd07d2d3c5e20f8d792448c",
+  "notes": "v7.10.23 - A faixa de cima agora mostra so as duas temperaturas (dentro do carro e la fora). Tirei a marcha e o A/C do topo - eles continuam no cartao embaixo da quilometragem e na lista do carro, so nao ficam repetidos la em cima. E o \"D\" da marcha nao aparece mais com o carro parado: antes qualquer leitura de velocidade acima de 3 km/h virava \"D\", e parado em ponto morto o leitor manda 4-8 km/h a toa; agora so mostra \"D\" acima de 10 km/h (claramente andando), abaixo disso quem decide a marcha e a polia/bit do cambio. Resto igual a v7.10.22."
 }
