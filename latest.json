@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "7.10.20",
+  "versionCode": 182,
+  "versionName": "7.10.21",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "a54a0b065dadb4a7d7bb95c7acbac060b1c5db30a44a5b23b14e027da81eb4cc",
-  "notes": "v7.10.20 - Tela principal e Clima mais limpos, Jarvis e musica. Tela inicial: tirei a marcha e o A/C repetidos la de cima (ja aparecem no cartao de baixo) e aumentei os numeros de velocidade/autonomia/marcha/motor. Clima: o \"la fora\" agora usa a temperatura real (internet) em vez do sensor que sobe parado; tirei as temperaturas repetidas da lista; os relogios subiram e o grafico de tendencia aparece sem precisar rolar. Tirei o \"ventilador\" que mostrava um numero errado. Jarvis agora responde que dia e hoje (le do relogio, sem internet). Musica: a tela principal mostra a ULTIMA faixa tocada mesmo parada - e o play retoma abrindo o Spotify."
+  "sha256": "027077dfd28d50ad0838adefb795edff03c651c2773eb5f969bf15f67645f36b",
+  "notes": "v7.10.21 - Conserto do Jarvis travando/sobrepondo a voz. O microfone estava abrindo no meio da fala (o timer era curto demais pra voz propria, que leva ~2-4s pra comecar), entao o Jarvis se ouvia e entrava em loop (falava, se ouvia, falava de novo). Agora o mic so abre quando a fala termina de verdade. Resto igual a v7.10.20."
 }
