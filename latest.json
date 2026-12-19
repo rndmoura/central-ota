@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "7.10.19",
+  "versionCode": 181,
+  "versionName": "7.10.20",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "03701bc34f7e8723736eb3efc202b98444385611f67f0779ce7c817fff91fce0",
-  "notes": "v7.10.19 - Pneus (TPMS) e OBD. Agora o TPMS escuta em RAJADAS: faz uma varredura ao ligar o carro e depois so a cada 30 minutos (antes ficava ouvindo o tempo todo e isso derrubava a conexao do OBD - visto no log). Com isso o OBD ganha prioridade no Bluetooth e fica mais estavel. Botao \"Atualizar\" na tela de Pneus pra uma varredura na hora quando quiser. Monitor de bateria dos sensores: avisa (na tela e por voz) quando a pilha de um sensor fica fraca, pra trocar. Protocolo travado no sensor instalado (mais leve, sem os codigos de outras marcas). A tela de Pneus continua guardando a ultima leitura de cada roda e nao zera mais."
+  "sha256": "a54a0b065dadb4a7d7bb95c7acbac060b1c5db30a44a5b23b14e027da81eb4cc",
+  "notes": "v7.10.20 - Tela principal e Clima mais limpos, Jarvis e musica. Tela inicial: tirei a marcha e o A/C repetidos la de cima (ja aparecem no cartao de baixo) e aumentei os numeros de velocidade/autonomia/marcha/motor. Clima: o \"la fora\" agora usa a temperatura real (internet) em vez do sensor que sobe parado; tirei as temperaturas repetidas da lista; os relogios subiram e o grafico de tendencia aparece sem precisar rolar. Tirei o \"ventilador\" que mostrava um numero errado. Jarvis agora responde que dia e hoje (le do relogio, sem internet). Musica: a tela principal mostra a ULTIMA faixa tocada mesmo parada - e o play retoma abrindo o Spotify."
 }
