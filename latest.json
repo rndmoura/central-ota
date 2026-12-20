@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "7.10.24",
+  "versionCode": 186,
+  "versionName": "7.10.25",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "8ddacecad02801d82765618aba4c49a9798c6553667b2eb08a3ed7f19bf00f5b",
-  "notes": "v7.10.24 - Voltou a velocidade do ventilador do A/C na tela Clima, agora com um ventilador de pas girando: quanto mais forte o ar, mais rapido ele gira, e mostra o nivel de 1 a 7 (igual as barrinhas do painel). A escala se calibra sozinha no carro - a primeira vez que voce leva o ventilador ate o maximo, o app aprende o topo e acerta os niveis. E o \"A/C ligado/desligado\" agora olha o COMPRESSOR de verdade (pelo evaporador: gelado = gelando), em vez do ventilador soprando - antes dizia \"ligado\" so porque o ar estava soprando, mesmo com o compressor desengatado. Os dois vem do OBD (ventilador 213C, evaporador 214B). Resto igual a v7.10.23."
+  "sha256": "442bef3305206db39071e2d2c0f6bedeac78e8e31ad1610660378888be02d72a",
+  "notes": "v7.10.25 - Desligar a tela agora apaga de VERDADE: alem de escurecer, usa root pra zerar o backlight do painel (antes so baixava o brilho da janela pra ~0,4%, por isso sobrava aquele brilho fraco). O audio e o resto do sistema seguem rodando. Pra acender, toque 2 VEZES na tela (1 toque nao acende, pra nao ligar sem querer). A volta e segura: tirar o escurecimento ja faz o proprio sistema reacender, nao depende do root. Se a caixa nao tiver root, cai no comportamento antigo (so escurece). Resto igual a v7.10.24."
 }
