@@ -1,7 +1,7 @@
 {
-  "versionCode": 187,
-  "versionName": "7.10.26",
+  "versionCode": 188,
+  "versionName": "7.10.27",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "aa636ee9ff9127ea7c62718fe389d059362b8b629807bc06bf702f64083666f5",
-  "notes": "v7.10.26 - Jarvis no mapa: quando voce pede pra navegar (\"me leva pra tal lugar\") e aparece mais de um endereco parecido, o Jarvis agora LE 2 ou 3 opcoes com o bairro e espera voce dizer o numero (um, dois, tres) pra escolher - antes ele ia direto no primeiro e as vezes era o errado. Se so tem um resultado, vai direto como antes; \"cancela/nenhum\" desiste. O campo \"Para onde\" digitado segue pegando o melhor resultado. Tambem fiz uma limpeza: tirei o registro de diagnostico do botao de voz do volante (as linhas \"volante?\"), que ja cumpriu a funcao - o botao do volante abrindo o Jarvis continua igual. Resto igual a v7.10.25."
+  "sha256": "29f42cdf76291617906e9eec2e362bb6d127addb91c2586feb048569289157bb",
+  "notes": "v7.10.27 - Limpeza: removido o teste de sonda do botao do volante (o botao 3 \"Testar microfone e volume do volante\" na tela de Sonda), que ja cumpriu a funcao - o botao de voz do volante abrindo o Jarvis continua funcionando igual. A gravacao bruta do OBD e as outras sondas (camera, Bluetooth do carro) ficam. So arrumacao de codigo, nada muda pra voce no dia a dia. Resto igual a v7.10.26."
 }
