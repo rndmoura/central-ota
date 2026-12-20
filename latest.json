@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "7.10.23",
+  "versionCode": 185,
+  "versionName": "7.10.24",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "4c7be42c889ad51aa63c64ecef7fd349ea6ae53e0bd07d2d3c5e20f8d792448c",
-  "notes": "v7.10.23 - A faixa de cima agora mostra so as duas temperaturas (dentro do carro e la fora). Tirei a marcha e o A/C do topo - eles continuam no cartao embaixo da quilometragem e na lista do carro, so nao ficam repetidos la em cima. E o \"D\" da marcha nao aparece mais com o carro parado: antes qualquer leitura de velocidade acima de 3 km/h virava \"D\", e parado em ponto morto o leitor manda 4-8 km/h a toa; agora so mostra \"D\" acima de 10 km/h (claramente andando), abaixo disso quem decide a marcha e a polia/bit do cambio. Resto igual a v7.10.22."
+  "sha256": "8ddacecad02801d82765618aba4c49a9798c6553667b2eb08a3ed7f19bf00f5b",
+  "notes": "v7.10.24 - Voltou a velocidade do ventilador do A/C na tela Clima, agora com um ventilador de pas girando: quanto mais forte o ar, mais rapido ele gira, e mostra o nivel de 1 a 7 (igual as barrinhas do painel). A escala se calibra sozinha no carro - a primeira vez que voce leva o ventilador ate o maximo, o app aprende o topo e acerta os niveis. E o \"A/C ligado/desligado\" agora olha o COMPRESSOR de verdade (pelo evaporador: gelado = gelando), em vez do ventilador soprando - antes dizia \"ligado\" so porque o ar estava soprando, mesmo com o compressor desengatado. Os dois vem do OBD (ventilador 213C, evaporador 214B). Resto igual a v7.10.23."
 }
