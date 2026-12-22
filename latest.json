@@ -1,7 +1,7 @@
 {
-  "versionCode": 188,
-  "versionName": "7.10.27",
+  "versionCode": 189,
+  "versionName": "7.10.28",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "29f42cdf76291617906e9eec2e362bb6d127addb91c2586feb048569289157bb",
-  "notes": "v7.10.27 - Limpeza: removido o teste de sonda do botao do volante (o botao 3 \"Testar microfone e volume do volante\" na tela de Sonda), que ja cumpriu a funcao - o botao de voz do volante abrindo o Jarvis continua funcionando igual. A gravacao bruta do OBD e as outras sondas (camera, Bluetooth do carro) ficam. So arrumacao de codigo, nada muda pra voce no dia a dia. Resto igual a v7.10.26."
+  "sha256": "caa00a73d8c8f7b8c890327c6f7e48c9fab6cc03c257964cffaaa95ca6b91875",
+  "notes": "v7.10.28 - Novo: \"Garimpar o carro na viagem\" na tela de Sonda do carro. Liga uma varredura ampla dos modulos do carro (motor, cambio, clima, carroceria, ABS) enquanto voce dirige: ela vai perguntando PIDs que ainda nao usamos e anota os que respondem, pra gente descobrir coisas novas (porta, cinto, luzes...). Pode ligar e fechar a tela - continua de onde parou a cada viagem, ate voce desligar. Nao atrapalha o painel (varre devagar quando o painel do OBD esta aberto). Resto igual a v7.10.27."
 }
