@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "7.10.29",
+  "versionCode": 191,
+  "versionName": "7.10.30",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "62cba3c48106b32404002e3f3801e2e80e162b4969a5e92a5d5c7074c2bb1649",
-  "notes": "v7.10.29 - Correcao: o botao \"Bloquear\" do topo agora trava de verdade. Antes, segurar o botao as vezes so selecionava o texto (apareciam as alcas) e nao travava. Agora a interface nao seleciona mais texto no toque longo. Resto igual a v7.10.28 (Garimpo de viagem continua)."
+  "sha256": "05e28ef308986278fe42123e02c4003d58f1b0badff7bc8cff715d1ed0774c17",
+  "notes": "v7.10.30 - Trava mais firme: quando a Central esta travada e alguem arrasta de cima pra abrir o painel do sistema (Internet/Bluetooth...), a Central fecha esse painel na hora pelo root. Tentativa - depende da caixa; testar no carro travado e arrastar de cima pra ver se fecha sozinho. (A bolinha flutuante ainda e um passo separado.) Resto igual a v7.10.29."
 }
