@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
-  "versionName": "7.10.33",
+  "versionCode": 195,
+  "versionName": "7.10.34",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "c220b75e0531f8f03b452890cecde6bf0f9a6396fa97ffc864b73e13b95c556e",
-  "notes": "v7.10.33 - Garimpo: comeca sozinho ao ligar o carro, continua de onde parou e nao perde mais o que achou quando o carro desliga. Ja volta com os 901 varridos e 104 achados de hoje."
+  "sha256": "6f03f3414b1f25dba8ee918ee326c7a79a7270113bd09cbe038cf4039e93cbbb",
+  "notes": "v7.10.34 - Mapa: o carrinho anda em cima da pista, no sentido certo. Nova visao de dentro do carro, com as sinaleiras a frente (botao no alto do mapa). Tela cheia com velocidade, placa e botoes maiores. Limite da pista em que voce esta. O bairro nao fica mais preso em Localizando. Garimpo repete mais as leituras que mudam."
 }
