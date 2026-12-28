@@ -1,7 +1,7 @@
 {
-  "versionCode": 193,
-  "versionName": "7.10.32",
+  "versionCode": 194,
+  "versionName": "7.10.33",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "09c23f15032333bf2a30cb3c07abe9a68a868ec20c37bf91bf836ad2db1f1dfa",
-  "notes": "v7.10.32 - Mapa: o carro segue sempre o sentido da rua e o bairro muda conforme voce anda. Placa: fica so o limite; pisca e toca um bipe ao passar 5% dele. Trava: teclado do PIN responde no primeiro toque; a bolinha so roda com a tela desbloqueada e nao deve mais fechar sozinha. Jarvis: avisa quando o microfone esta mudo."
+  "sha256": "c220b75e0531f8f03b452890cecde6bf0f9a6396fa97ffc864b73e13b95c556e",
+  "notes": "v7.10.33 - Garimpo: comeca sozinho ao ligar o carro, continua de onde parou e nao perde mais o que achou quando o carro desliga. Ja volta com os 901 varridos e 104 achados de hoje."
 }
