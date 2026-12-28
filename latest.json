@@ -1,7 +1,7 @@
 {
-  "versionCode": 192,
-  "versionName": "7.10.31",
+  "versionCode": 193,
+  "versionName": "7.10.32",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "4ae562da3e6d4cc315d888b538da6410417ec5396694e9db128f1f88e4d70274",
-  "notes": "v7.10.31 - Trava: com a tela bloqueada, a barra de cima e a bolinha flutuante ficam desativadas; voltam ao desbloquear. Jarvis: agora entende a frase inteira em vez de palavras soltas, aceita dois pedidos juntos, lembra da conversa por 3 minutos e diz quando nao consegue. Comandos curtos continuam na hora e funcionam sem o Claude."
+  "sha256": "09c23f15032333bf2a30cb3c07abe9a68a868ec20c37bf91bf836ad2db1f1dfa",
+  "notes": "v7.10.32 - Mapa: o carro segue sempre o sentido da rua e o bairro muda conforme voce anda. Placa: fica so o limite; pisca e toca um bipe ao passar 5% dele. Trava: teclado do PIN responde no primeiro toque; a bolinha so roda com a tela desbloqueada e nao deve mais fechar sozinha. Jarvis: avisa quando o microfone esta mudo."
 }
