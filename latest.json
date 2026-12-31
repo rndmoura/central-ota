@@ -1,7 +1,7 @@
 {
-  "versionCode": 197,
-  "versionName": "7.10.36",
+  "versionCode": 198,
+  "versionName": "7.10.37",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "9414fc93fe828bef34218c85d9c845722f82020c0bbabfe586b97b2b38b1c595",
-  "notes": "v7.10.36 - Garimpo: procura codigos novos e confirma os ja achados ao mesmo tempo, priorizando os que tem menos leituras, e grava cada leitura junto com velocidade, giro e carga."
+  "sha256": "a137efdb287e0c37da79e19d6f7ccee12090c7f357cce9a62f0e931b7504f891",
+  "notes": "v7.10.37 - Telas de carro: todas as abas cabem sem rolagem, botoes grandes, Mais em quadro, Inicio num toque e apps mais usados primeiro. Abertura mais leve, com o logo Toyota girando."
 }
