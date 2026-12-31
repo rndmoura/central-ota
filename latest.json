@@ -1,7 +1,7 @@
 {
-  "versionCode": 196,
-  "versionName": "7.10.35",
+  "versionCode": 197,
+  "versionName": "7.10.36",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "25a6cbebc1dfb4374235bc9f940f742ec13d09929c1d5aefe6515211e6b130a5",
-  "notes": "v7.10.35 - Placa de limite: as ruas da Grande Porto Alegre, com limites, sinaleiras e bairros, agora ficam dentro da Central e funcionam sem internet. Atualizacao: o texto do botao volta a aparecer."
+  "sha256": "9414fc93fe828bef34218c85d9c845722f82020c0bbabfe586b97b2b38b1c595",
+  "notes": "v7.10.36 - Garimpo: procura codigos novos e confirma os ja achados ao mesmo tempo, priorizando os que tem menos leituras, e grava cada leitura junto com velocidade, giro e carga."
 }
