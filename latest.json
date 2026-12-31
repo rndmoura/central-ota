@@ -1,7 +1,7 @@
 {
-  "versionCode": 195,
-  "versionName": "7.10.34",
+  "versionCode": 196,
+  "versionName": "7.10.35",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "6f03f3414b1f25dba8ee918ee326c7a79a7270113bd09cbe038cf4039e93cbbb",
-  "notes": "v7.10.34 - Mapa: o carrinho anda em cima da pista, no sentido certo. Nova visao de dentro do carro, com as sinaleiras a frente (botao no alto do mapa). Tela cheia com velocidade, placa e botoes maiores. Limite da pista em que voce esta. O bairro nao fica mais preso em Localizando. Garimpo repete mais as leituras que mudam."
+  "sha256": "25a6cbebc1dfb4374235bc9f940f742ec13d09929c1d5aefe6515211e6b130a5",
+  "notes": "v7.10.35 - Placa de limite: as ruas da Grande Porto Alegre, com limites, sinaleiras e bairros, agora ficam dentro da Central e funcionam sem internet. Atualizacao: o texto do botao volta a aparecer."
 }
