@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "7.10.39",
+  "versionCode": 201,
+  "versionName": "7.10.40",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "1ef46209afd130f8d7a2095bf5cece82127ec335f17737b1e852df4bde6203a7",
-  "notes": "v7.10.39 - Revisao de todos os botoes: Wi-Fi dentro de Rede abre, mapa grande nao cobre mais a tela pedida ao Jarvis, menu Mais nao fica aberto sozinho. Tema, Sondas, Som e Atualizacao com botoes e letras maiores."
+  "sha256": "1905a38e5ee08a1e7c478ef56f7a27b11f56ae4331e369abcfa3083cce3a8bd4",
+  "notes": "v7.10.40 - Jarvis para a musica enquanto escuta e tenta se recuperar quando o microfone vem mudo. Nova tela Configuracoes, Volante: escolha o que cada botao faz e teste ali mesmo."
 }
