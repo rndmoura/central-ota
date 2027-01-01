@@ -1,7 +1,7 @@
 {
-  "versionCode": 199,
-  "versionName": "7.10.38",
+  "versionCode": 200,
+  "versionName": "7.10.39",
   "url": "https://raw.githubusercontent.com/rndmoura/central-ota/main/app-debug.apk",
-  "sha256": "dbd41d97a92555d2e2d1935a9da427c0f7449cd2ebaec2d73c660e8bc4ad807f",
-  "notes": "v7.10.38 - Limpeza: sairam estilos e codigo sem uso (nada muda na tela). Da v7.10.37: Telas de carro: todas as abas cabem sem rolagem, botoes grandes, Mais em quadro, Inicio num toque e apps mais usados primeiro. Abertura mais leve, com o logo Toyota girando."
+  "sha256": "1ef46209afd130f8d7a2095bf5cece82127ec335f17737b1e852df4bde6203a7",
+  "notes": "v7.10.39 - Revisao de todos os botoes: Wi-Fi dentro de Rede abre, mapa grande nao cobre mais a tela pedida ao Jarvis, menu Mais nao fica aberto sozinho. Tema, Sondas, Som e Atualizacao com botoes e letras maiores."
 }
